@@ -1,4 +1,4 @@
-# API AdonisJS Portfolio
+# API AdonisJS
 
 API REST simples em AdonisJS + TypeScript para um portfolio publico com usuarios,
 lojas, vendedores e produtos.

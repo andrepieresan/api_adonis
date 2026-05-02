@@ -1,0 +1,22 @@
+# Dependencies and AdonisJS build
+node_modules
+build
+tmp
+
+# Secrets
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# Editors
+.fleet
+.idea
+.vscode
+
+# Platform
+.DS_Store
